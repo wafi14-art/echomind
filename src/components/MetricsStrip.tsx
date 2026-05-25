@@ -16,8 +16,8 @@ export default function MetricsStrip() {
       {/* Subtle background glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[200px] bg-[#38bdf8]/5 blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-6">
           {metrics.map((m, i) => {
             const Icon = m.icon;
             return (
@@ -30,7 +30,7 @@ export default function MetricsStrip() {
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
                 className="group"
               >
-                <div className="p-5 rounded-2xl bg-gradient-to-br from-white/3 to-transparent border border-white/5 hover:border-white/10 transition-all duration-300 hover:bg-white/5 relative overflow-hidden h-full">
+                <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-white/3 to-transparent border border-white/5 hover:border-white/10 transition-all duration-300 hover:bg-white/5 relative overflow-hidden h-full">
                   {/* Hover gradient background */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${m.color} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none`} />
 

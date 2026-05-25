@@ -166,7 +166,7 @@ export default function ROICalculator() {
           className="grid lg:grid-cols-5 gap-6"
         >
           {/* Inputs */}
-          <div className="lg:col-span-2 glass-panel p-8 rounded-[2rem] border border-white/10 bg-white/3 space-y-8">
+          <div className="lg:col-span-2 glass-panel p-5 sm:p-8 rounded-2xl sm:rounded-[2rem] border border-white/10 bg-white/3 space-y-8">
             <div>
               <h3 className="text-lg font-bold text-white mb-1">Configure Your Profile</h3>
               <p className="text-xs text-zinc-500">Adjust inputs to model your environmental impact</p>
@@ -229,7 +229,7 @@ export default function ROICalculator() {
             {/* Impact score hero */}
             <motion.div
               layout
-              className="relative p-8 rounded-[2rem] border border-accent/20 bg-gradient-to-br from-[#060d07]/90 to-[#0a0a0a]/80 overflow-hidden"
+              className="relative p-6 sm:p-8 rounded-2xl sm:rounded-[2rem] border border-accent/20 bg-gradient-to-br from-[#060d07]/90 to-[#0a0a0a]/80 overflow-hidden"
             >
               <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 blur-[100px] rounded-full" />
               <div className="relative z-10 flex items-center gap-6">
@@ -264,7 +264,7 @@ export default function ROICalculator() {
             </motion.div>
 
             {/* KPI grid */}
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
               <ResultCard
                 icon={Leaf}
                 label="CO₂ Reduction"

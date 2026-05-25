@@ -79,7 +79,7 @@ export default function DashboardOnboarding({ onSkip }: { onSkip: () => void }) 
         initial={{ opacity: 0, scale: 0.98 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.15 }}
-        className="relative rounded-[2rem] overflow-hidden border border-accent/20 bg-gradient-to-br from-[#060d07]/90 via-[#0a0a0a]/80 to-[#060d07]/90 backdrop-blur-2xl p-8"
+        className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden border border-accent/20 bg-gradient-to-br from-[#060d07]/90 via-[#0a0a0a]/80 to-[#060d07]/90 backdrop-blur-2xl p-5 sm:p-8"
       >
         {/* Ambient glow */}
         <div className="absolute top-0 right-0 w-80 h-80 bg-accent/6 blur-[100px] rounded-full pointer-events-none" />
@@ -150,7 +150,7 @@ export default function DashboardOnboarding({ onSkip }: { onSkip: () => void }) 
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 + i * 0.1 }}
               onClick={() => setSelectedStep(step.id)}
-              className={`relative rounded-2xl border p-6 cursor-pointer transition-all duration-300 group overflow-hidden
+              className={`relative rounded-2xl border p-4 sm:p-6 cursor-pointer transition-all duration-300 group overflow-hidden
                 ${isActive
                   ? 'border-accent/30 bg-accent/5 shadow-[0_0_30px_rgba(0,255,128,0.06)]'
                   : 'border-white/8 bg-white/3 hover:border-white/15 hover:bg-white/5'

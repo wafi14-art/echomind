@@ -19,7 +19,7 @@ export default function ScannerPage() {
         
         <Navbar />
 
-        <main className="flex-1 flex flex-col items-center justify-center pt-32 pb-24 px-6 relative z-10">
+        <main className="flex-1 flex flex-col items-center justify-center pt-20 md:pt-32 pb-12 md:pb-24 px-4 sm:px-6 relative z-10">
           
           {/* Premium Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5 mb-8 backdrop-blur-md">
@@ -30,7 +30,7 @@ export default function ScannerPage() {
           </div>
 
           {/* Hero Heading */}
-          <div className="text-center max-w-3xl mx-auto mb-16">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-16">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">
               {t('scannerPage.title1')} <span className="text-glow text-accent">{t('scannerPage.title2')}</span>
             </h1>

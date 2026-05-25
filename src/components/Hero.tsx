@@ -10,13 +10,13 @@ export default function Hero() {
   const { t } = useLanguage();
 
   return (
-    <section className="relative pt-32 pb-32 overflow-hidden flex flex-col items-center text-center">
+    <section className="relative pt-24 md:pt-32 pb-16 md:pb-32 overflow-hidden flex flex-col items-center text-center">
       {/* Cinematic Ambient Background (Dual Accent Glow) */}
       <div className="absolute top-[5%] left-[-25%] w-[70%] h-[50%] bg-accent/6 blur-[200px] rounded-full pointer-events-none" />
       <div className="absolute top-[20%] right-[-15%] w-[60%] h-[45%] bg-[#38bdf8]/4 blur-[180px] rounded-full pointer-events-none" />
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[80%] h-[200px] bg-gradient-to-t from-black to-transparent pointer-events-none" />
 
-      <div className="max-w-6xl mx-auto px-6 relative z-10">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
         {/* Leadership Badge */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -42,7 +42,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.1 }}
           className="mb-8"
         >
-          <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tighter mb-6 leading-[0.95] text-white">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tighter mb-6 leading-[0.95] text-white">
             Enterprise-Grade
             <br className="hidden md:block" />
             <span className="text-glow text-accent">Waste Intelligence</span>
@@ -56,7 +56,7 @@ export default function Hero() {
           transition={{ ...springConfig, delay: 0.15 }}
           className="mb-12"
         >
-          <p className="text-lg md:text-xl lg:text-2xl text-zinc-400 max-w-4xl mx-auto leading-relaxed font-light">
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-zinc-400 max-w-4xl mx-auto leading-relaxed font-light">
             AI-powered computer vision meets deterministic taxonomy. Scale your sustainability operations with confidence — 
             <span className="text-white font-semibold"> compliance guaranteed</span>.
           </p>

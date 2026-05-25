@@ -150,7 +150,7 @@ export default function AIWasteScanner() {
   const ResultIcon = IconMap[resultData?.iconType ?? 'refresh'] ?? RefreshCw;
 
   return (
-    <div className="w-full max-w-4xl mx-auto glass-panel border border-white/5 p-2 md:p-6 rounded-[2.5rem] shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden bg-[#0a0a0a]/80 backdrop-blur-3xl">
+    <div className="w-full max-w-4xl mx-auto glass-panel border border-white/5 p-2 sm:p-4 md:p-6 rounded-2xl sm:rounded-[2.5rem] shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden bg-[#0a0a0a]/80 backdrop-blur-3xl">
       {/* Inner subtle noise/glow */}
       <div className="absolute inset-0 bg-gradient-to-b from-white/[0.02] to-transparent pointer-events-none" />
       <div className="absolute top-0 right-0 w-64 h-64 bg-accent/10 blur-[100px] rounded-full pointer-events-none" />
@@ -170,7 +170,7 @@ export default function AIWasteScanner() {
         )}
       </AnimatePresence>
 
-      <div className="p-6 md:p-10 relative z-10">
+      <div className="p-4 sm:p-6 md:p-10 relative z-10">
         <div className="flex items-center justify-between mb-10">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shadow-inner">
@@ -323,7 +323,7 @@ export default function AIWasteScanner() {
                 </div>
 
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="glass-panel p-4 bg-white/5 flex flex-col justify-between">
+                  <div className="glass-panel p-3.5 sm:p-4 bg-white/5 flex flex-col justify-between">
                     <p className="text-xs text-zinc-500 uppercase font-semibold mb-1">{t('scanner.recyclability')}</p>
                     <p className="text-2xl font-bold text-white">{resultData.recyclability}%</p>
                     <div className="w-full h-1.5 bg-white/10 rounded-full mt-3 overflow-hidden">
@@ -336,7 +336,7 @@ export default function AIWasteScanner() {
                     </div>
                   </div>
 
-                  <div className="glass-panel p-4 bg-white/5 flex flex-col justify-between">
+                  <div className="glass-panel p-3.5 sm:p-4 bg-white/5 flex flex-col justify-between">
                     <p className="text-xs text-zinc-500 uppercase font-semibold mb-1">{t('scanner.dangerLevel')}</p>
                     <p className={`text-xl font-bold ${resultData.danger === 'High' || resultData.danger === 'Critical' ? 'text-red-500' : 'text-white'}`}>
                       {resultData.danger}
@@ -347,7 +347,7 @@ export default function AIWasteScanner() {
                   </div>
                 </div>
 
-                <div className="glass-panel p-5 border-l-4 border-l-accent bg-gradient-to-r from-accent/10 to-transparent">
+                <div className="glass-panel p-4 sm:p-5 border-l-4 border-l-accent bg-gradient-to-r from-accent/10 to-transparent">
                   <h4 className="text-sm font-semibold text-white flex items-center gap-2 mb-2">
                     <Info className="w-4 h-4 text-accent" />
                     {t('scanner.recommendedAction')}
@@ -365,7 +365,7 @@ export default function AIWasteScanner() {
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.55, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                  className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-5 space-y-4"
+                  className="rounded-xl sm:rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-4 sm:p-5 space-y-4"
                 >
                   {/* Header row */}
                   <div className="flex items-center justify-between flex-wrap gap-2">

@@ -67,7 +67,7 @@ export default function LiveFeed() {
   }, []);
 
   return (
-    <section className="py-20 px-6 relative border-t border-white/5 bg-gradient-to-b from-[#050505] to-[#000]">
+    <section className="py-12 md:py-20 px-4 sm:px-6 relative border-t border-white/5 bg-gradient-to-b from-[#050505] to-[#000]">
       <div className="max-w-5xl mx-auto relative z-10">
         {/* Section Label */}
         <motion.div
@@ -89,7 +89,7 @@ export default function LiveFeed() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="glass-panel-deep rounded-[2rem] border border-white/10 bg-gradient-to-b from-black/70 to-black/80 shadow-[0_0_60px_rgba(56,189,248,0.1)] overflow-hidden hover:border-white/15 transition-all duration-300"
+          className="glass-panel-deep rounded-2xl sm:rounded-[2rem] border border-white/10 bg-gradient-to-b from-black/70 to-black/80 shadow-[0_0_60px_rgba(56,189,248,0.1)] overflow-hidden hover:border-white/15 transition-all duration-300"
         >
           
           {/* Header Bar */}
@@ -109,7 +109,7 @@ export default function LiveFeed() {
           </div>
 
           {/* Console Area with grid background */}
-          <div className="relative p-6 font-mono text-[11px] leading-relaxed min-h-[220px] flex flex-col justify-end overflow-hidden select-none bg-[linear-gradient(to_right,rgba(255,255,255,0.01)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:40px_40px]">
+          <div className="relative p-4 sm:p-6 font-mono text-[11px] leading-relaxed min-h-[220px] flex flex-col justify-end overflow-hidden select-none bg-[linear-gradient(to_right,rgba(255,255,255,0.01)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:40px_40px]">
             
             {/* Subtle scan line animation */}
             <motion.div
@@ -126,7 +126,7 @@ export default function LiveFeed() {
                   animate={{ opacity: 1, x: 0, height: 'auto' }}
                   exit={{ opacity: 0, y: -10, height: 0 }}
                   transition={{ duration: 0.4, ease: "easeOut" }}
-                  className="flex items-start gap-3 py-2 border-b border-white/[0.03] last:border-b-0 overflow-hidden relative z-10 hover:bg-white/[0.02] transition-colors px-2 -mx-2 rounded"
+                  className="flex items-start gap-2 sm:gap-3 py-1.5 sm:py-2 border-b border-white/[0.03] last:border-b-0 overflow-hidden relative z-10 hover:bg-white/[0.02] transition-colors px-1 sm:px-2 -mx-1 sm:-mx-2 rounded"
                 >
                   <span className="text-zinc-700 font-bold shrink-0 w-12">{log.time}</span>
                   

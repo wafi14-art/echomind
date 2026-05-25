@@ -21,14 +21,14 @@ export default function ConversionPanel({ onContinueExploring }: ConversionPanel
       initial={{ opacity: 0, y: 40, scale: 0.97 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
-      className="relative mt-8 rounded-[2rem] overflow-hidden"
+      className="relative mt-8 rounded-2xl sm:rounded-[2rem] overflow-hidden"
     >
       {/* Ambient glow */}
       <div className="absolute inset-0 bg-gradient-to-br from-accent/10 via-transparent to-accent/5 pointer-events-none" />
       <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-accent/8 blur-[80px] rounded-full pointer-events-none" />
 
       {/* Glass panel */}
-      <div className="relative border border-accent/20 bg-[#060d07]/80 backdrop-blur-2xl p-8 md:p-10 rounded-[2rem]">
+      <div className="relative border border-accent/20 bg-[#060d07]/80 backdrop-blur-2xl p-5 sm:p-8 md:p-10 rounded-2xl sm:rounded-[2rem]">
         {/* Header badge */}
         <motion.div
           initial={{ opacity: 0, y: -10 }}
@@ -42,7 +42,7 @@ export default function ConversionPanel({ onContinueExploring }: ConversionPanel
           </span>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 items-center">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center">
           {/* Left column — messaging */}
           <div>
             <motion.h3

@@ -107,14 +107,14 @@ export default function DashboardMetrics() {
   ];
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-6 md:mb-8">
       {metricsList.map((metric, i) => (
         <motion.div
           key={metric.id}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: i * 0.1 }}
-          className="glass-panel p-6 bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group relative overflow-hidden"
+          className="glass-panel p-4 sm:p-6 bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group relative overflow-hidden"
         >
           <div className="absolute top-0 right-0 w-32 h-32 bg-accent/5 blur-[50px] rounded-full group-hover:bg-accent/10 transition-colors pointer-events-none" />
 

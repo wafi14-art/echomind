@@ -33,7 +33,7 @@ export default function Features() {
   };
 
   return (
-    <section id="features" className="py-32 px-6 relative border-t border-white/5 bg-[#050505]/40">
+    <section id="features" className="py-16 md:py-32 px-4 sm:px-6 relative border-t border-white/5 bg-[#050505]/40">
       <div className="absolute top-1/4 left-1/4 w-[600px] h-[400px] bg-accent/3 blur-[150px] rounded-full pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/3 w-[500px] h-[300px] bg-[#38bdf8]/2 blur-[140px] rounded-full pointer-events-none" />
       
@@ -94,7 +94,7 @@ export default function Features() {
                 key={i}
                 variants={itemVariants}
                 whileHover={{ y: -8, transition: { duration: 0.3 } }}
-                className={`enterprise-card p-8 rounded-[2rem] bg-white/3 hover:bg-white/8 transition-all border border-white/5 group relative overflow-hidden ${hoverBorderColor}`}
+                className={`enterprise-card p-6 sm:p-8 rounded-2xl sm:rounded-[2rem] bg-white/3 hover:bg-white/8 transition-all border border-white/5 group relative overflow-hidden ${hoverBorderColor}`}
               >
                 {/* Gradient background on hover */}
                 <div className={`absolute inset-0 bg-gradient-to-br ${isBlueHighlight ? 'from-[#38bdf8]/8' : 'from-accent/8'} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />

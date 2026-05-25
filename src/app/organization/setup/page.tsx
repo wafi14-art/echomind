@@ -23,21 +23,21 @@ export default function OrganizationSetupPage() {
     <ProtectedRoute>
       <div className="min-h-screen bg-black text-white flex flex-col">
         <Navbar />
-        <main className="flex-1 max-w-5xl w-full mx-auto px-6 py-24 mt-8">
+        <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-20 sm:py-24 mt-6 sm:mt-8">
           <PageTransition>
-            <div className="mb-10">
+            <div className="mb-7 sm:mb-10">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-bold uppercase tracking-widest mb-4">
                 <Building2 className="w-4 h-4" />
                 Organization Setup
               </div>
-              <h1 className="text-4xl font-bold tracking-tight mb-3">Configure your sustainability workspace</h1>
+              <h1 className="text-2xl sm:text-4xl font-bold tracking-tight mb-3">Configure your sustainability workspace</h1>
               <p className="text-zinc-400 max-w-2xl">
                 Set your organization profile, reporting standard, and baseline targets. This completes the first onboarding step.
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-6">
-              <section className="lg:col-span-2 glass-panel rounded-2xl border border-white/10 bg-white/5 p-6 space-y-5">
+            <form onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-4 sm:gap-6">
+              <section className="lg:col-span-2 glass-panel rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-6 space-y-4 sm:space-y-5">
                 <div>
                   <label className="block text-xs font-semibold text-zinc-500 uppercase tracking-widest mb-2">Organization Name</label>
                   <input defaultValue="Acme Corporation" className="w-full rounded-xl bg-black/40 border border-white/10 px-4 py-3 text-white focus:outline-none focus:border-accent/50" />
@@ -73,13 +73,13 @@ export default function OrganizationSetupPage() {
                     <input type="number" defaultValue={25} className="w-full rounded-xl bg-black/40 border border-white/10 px-4 py-3 text-white focus:outline-none focus:border-accent/50" />
                   </div>
                 </div>
-                <button className="inline-flex items-center gap-2 rounded-xl bg-accent text-black px-5 py-3 font-bold hover:bg-accent-dark transition-all box-glow">
+                <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-accent text-black px-5 py-3 font-bold hover:bg-accent-dark transition-all box-glow">
                   Save Organization
                   <ChevronRight className="w-4 h-4" />
                 </button>
               </section>
 
-              <aside className="glass-panel rounded-2xl border border-white/10 bg-white/5 p-6 space-y-4">
+              <aside className="glass-panel rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-6 space-y-4">
                 <Target className="w-8 h-8 text-accent" />
                 <h2 className="font-bold text-white">What this unlocks</h2>
                 <p className="text-sm text-zinc-400">Your dashboard can compare scans against baseline targets and produce executive-ready reports.</p>

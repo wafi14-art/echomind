@@ -12,11 +12,11 @@ export default function EnterpriseTrust() {
   ];
 
   return (
-    <section className="py-20 px-6 relative border-t border-white/5 bg-[#050505]/20">
+    <section className="py-12 md:py-20 px-4 sm:px-6 relative border-t border-white/5 bg-[#050505]/20">
       <div className="max-w-7xl mx-auto relative z-10">
         
         {/* Compliance Certification Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-16">
           {certifications.map((c, i) => {
             const Icon = c.icon;
             return (
@@ -26,7 +26,7 @@ export default function EnterpriseTrust() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.08 }}
-                className="glass-panel p-6 rounded-2xl bg-white/[0.02] border border-white/5 flex items-start gap-4 hover:bg-white/5 transition-colors"
+                className="glass-panel p-5 sm:p-6 rounded-2xl bg-white/[0.02] border border-white/5 flex items-start gap-4 hover:bg-white/5 transition-colors"
               >
                 <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
                   <Icon className="w-4 h-4 text-accent" />

@@ -15,7 +15,7 @@ export default function Stats() {
   ];
 
   return (
-    <section id="stats" className="py-32 px-6 relative overflow-hidden border-t border-white/5 bg-[#050505]/40">
+    <section id="stats" className="py-16 md:py-32 px-4 sm:px-6 relative overflow-hidden border-t border-white/5 bg-[#050505]/40">
       {/* Background Glow */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-accent/4 blur-[180px] rounded-full pointer-events-none" />
       <div className="absolute bottom-1/3 right-1/4 w-[600px] h-[350px] bg-[#38bdf8]/3 blur-[160px] rounded-full pointer-events-none" />
@@ -57,7 +57,7 @@ export default function Stats() {
                 whileHover={{ y: -8, transition: { duration: 0.3 } }}
                 className="group relative"
               >
-                <div className="glass-panel-premium p-10 rounded-[2.5rem] bg-white/5 border border-white/5 hover:border-white/10 transition-all relative overflow-hidden h-full flex flex-col items-center text-center">
+                <div className="glass-panel-premium p-6 sm:p-10 rounded-2xl sm:rounded-[2.5rem] bg-white/5 border border-white/5 hover:border-white/10 transition-all relative overflow-hidden h-full flex flex-col items-center text-center">
                   {/* Gradient background on hover */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${stat.accentColor} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
 

@@ -7,7 +7,7 @@ export default function ScannerShowcase() {
   const springConfig = { type: "spring" as const, stiffness: 80, damping: 15 };
 
   return (
-    <section className="py-32 px-6 relative overflow-hidden border-t border-white/5 bg-[#050505]/40">
+    <section className="py-16 md:py-32 px-4 sm:px-6 relative overflow-hidden border-t border-white/5 bg-[#050505]/40">
       {/* Enhanced Background glow */}
       <div className="absolute top-[20%] left-[5%] w-[700px] h-[400px] bg-accent/4 blur-[200px] rounded-full pointer-events-none" />
       <div className="absolute bottom-[10%] right-[5%] w-[650px] h-[380px] bg-[#38bdf8]/3 blur-[180px] rounded-full pointer-events-none" />
@@ -55,7 +55,7 @@ export default function ScannerShowcase() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="relative aspect-square w-full rounded-[2.5rem] overflow-hidden border border-white/10 bg-[#070707] shadow-[0_0_60px_rgba(0,0,0,0.8)] group-hover:border-accent/20 transition-all duration-500"
+              className="relative aspect-[4/3] sm:aspect-square w-full rounded-2xl sm:rounded-[2.5rem] overflow-hidden border border-white/10 bg-[#070707] shadow-[0_0_60px_rgba(0,0,0,0.8)] group-hover:border-accent/20 transition-all duration-500"
             >
               {/* Simulated Image */}
               <div 
@@ -154,7 +154,7 @@ export default function ScannerShowcase() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={springConfig}
-              className="glass-panel-premium p-8 rounded-[2.5rem] border border-white/10 bg-white/5 backdrop-blur-3xl relative overflow-hidden"
+              className="glass-panel-premium p-5 sm:p-8 rounded-2xl sm:rounded-[2.5rem] border border-white/10 bg-white/5 backdrop-blur-3xl relative overflow-hidden"
             >
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#38bdf8]/4 blur-[80px] rounded-full pointer-events-none" />
 
@@ -176,7 +176,7 @@ export default function ScannerShowcase() {
 
               {/* Metrics Grid */}
               <div className="grid grid-cols-2 gap-4 mb-8 relative z-10">
-                <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-accent/20 transition-all duration-300">
+                <div className="p-4 sm:p-5 rounded-xl bg-white/5 border border-white/5 hover:border-accent/20 transition-all duration-300">
                   <p className="text-[10px] text-zinc-500 uppercase font-bold tracking-wider mb-2">Recyclability Index</p>
                   <p className="text-3xl font-extrabold text-accent">92%</p>
                   <div className="w-full h-2 bg-white/10 rounded-full mt-4 overflow-hidden">
@@ -190,7 +190,7 @@ export default function ScannerShowcase() {
                   </div>
                 </div>
 
-                <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-[#38bdf8]/20 transition-all duration-300">
+                <div className="p-4 sm:p-5 rounded-xl bg-white/5 border border-white/5 hover:border-[#38bdf8]/20 transition-all duration-300">
                   <p className="text-[10px] text-zinc-500 uppercase font-bold tracking-wider mb-2">Environmental Severity</p>
                   <p className="text-3xl font-extrabold text-[#38bdf8]">18 / 100</p>
                   <div className="w-full h-2 bg-white/10 rounded-full mt-4 overflow-hidden">

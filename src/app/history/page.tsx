@@ -17,10 +17,10 @@ export default function HistoryPage() {
       <div className="min-h-screen bg-[#000000] text-white flex flex-col">
         <Navbar />
 
-        <main className="flex-1 max-w-5xl w-full mx-auto px-6 py-24 mt-8">
+        <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-20 sm:py-24 mt-6 sm:mt-8">
           <PageTransition>
             {/* Page header */}
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7 sm:mb-10">
               <div>
                 <div className="flex items-center gap-2 mb-3">
                   <div className="w-10 h-10 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center">
@@ -30,7 +30,7 @@ export default function HistoryPage() {
                     Sustainability Archive
                   </span>
                 </div>
-                <h1 className="text-4xl font-bold tracking-tight mb-2">
+                <h1 className="text-2xl sm:text-4xl font-bold tracking-tight mb-2">
                   Scan <span className="text-glow text-accent">History</span>
                 </h1>
                 <p className="text-zinc-400 text-sm">
@@ -45,17 +45,17 @@ export default function HistoryPage() {
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.15 }}
-                className="grid grid-cols-3 gap-4 mb-8"
+                className="grid grid-cols-3 gap-2 sm:gap-4 mb-6 sm:mb-8"
               >
                 {[
                   { icon: TrendingUp, label: 'Total Scans', value: metrics.totalScans, suffix: '', color: 'text-white' },
                   { icon: Leaf,       label: 'CO₂ Saved',   value: metrics.co2ReductionKg, suffix: ' kg', color: 'text-accent' },
                   { icon: Zap,        label: 'Avg Efficiency', value: metrics.recyclingEfficiency, suffix: '%', color: 'text-blue-400' },
                 ].map((stat, i) => (
-                  <div key={i} className="glass-panel p-4 border border-white/10 text-center">
-                    <stat.icon className={`w-4 h-4 mx-auto mb-2 ${stat.color}`} />
-                    <p className={`text-xl font-bold ${stat.color}`}>{stat.value}{stat.suffix}</p>
-                    <p className="text-[11px] text-zinc-500 mt-0.5">{stat.label}</p>
+                  <div key={i} className="glass-panel p-3 sm:p-4 border border-white/10 text-center rounded-2xl">
+                    <stat.icon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 mx-auto mb-1.5 sm:mb-2 ${stat.color}`} />
+                    <p className={`text-base sm:text-xl font-bold ${stat.color}`}>{stat.value}{stat.suffix}</p>
+                    <p className="text-[10px] sm:text-[11px] text-zinc-500 mt-0.5">{stat.label}</p>
                   </div>
                 ))}
               </motion.div>

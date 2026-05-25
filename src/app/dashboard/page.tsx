@@ -41,10 +41,10 @@ export default function DashboardPage() {
 
         <Navbar />
 
-        <main className="flex-1 max-w-7xl w-full mx-auto px-6 py-24 mt-8">
+        <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-16 md:py-24 mt-4 md:mt-8">
           <PageTransition>
             {/* Dashboard Header */}
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 md:mb-12">
               <div>
                 {org && (
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-3">

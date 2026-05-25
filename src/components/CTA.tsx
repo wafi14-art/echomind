@@ -9,12 +9,12 @@ export default function CTA() {
   const { t } = useLanguage();
 
   return (
-    <section className="py-24 px-6 relative overflow-hidden border-t border-white/5">
+    <section className="py-12 md:py-24 px-4 sm:px-6 relative overflow-hidden border-t border-white/5">
       {/* Background neon elements */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(0,255,128,0.03),transparent_40%)] pointer-events-none" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(56,189,248,0.03),transparent_40%)] pointer-events-none" />
 
-      <div className="max-w-5xl mx-auto glass-panel p-12 md:p-20 rounded-[3rem] bg-[#050505]/80 border border-white/5 shadow-2xl relative overflow-hidden flex flex-col items-center text-center">
+      <div className="max-w-5xl mx-auto glass-panel p-6 sm:p-12 md:p-20 rounded-2xl sm:rounded-[3rem] bg-[#050505]/80 border border-white/5 shadow-2xl relative overflow-hidden flex flex-col items-center text-center">
         {/* Border glow */}
         <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#38bdf8]/40 to-transparent" />
         <div className="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-accent/30 to-transparent" />
@@ -29,7 +29,7 @@ export default function CTA() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white tracking-tight leading-tight"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white tracking-tight leading-tight"
           >
             {t('cta.title')}
           </motion.h2>

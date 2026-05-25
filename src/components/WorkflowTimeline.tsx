@@ -64,7 +64,7 @@ export default function WorkflowTimeline() {
   };
 
   return (
-    <section className="py-32 px-6 relative border-t border-white/5 bg-[#050505]/40">
+    <section className="py-16 md:py-32 px-4 sm:px-6 relative border-t border-white/5 bg-[#050505]/40">
       {/* Background radial highlight */}
       <div className="absolute top-[10%] left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#38bdf8]/3 blur-[160px] rounded-full pointer-events-none" />
       <div className="absolute bottom-1/4 left-1/3 w-[600px] h-[300px] bg-accent/2 blur-[140px] rounded-full pointer-events-none" />
@@ -111,7 +111,7 @@ export default function WorkflowTimeline() {
                   <div className="hidden lg:block absolute top-[52px] right-[-15px] w-8 h-[2px] bg-gradient-to-r from-white/10 to-transparent z-20 pointer-events-none group-hover:from-[#38bdf8]/30 group-hover:to-transparent transition-all duration-300" />
                 )}
 
-                <div className="glass-panel p-8 rounded-[2rem] bg-white/5 border border-white/5 hover:border-white/10 transition-all duration-300 hover:bg-white/8 relative flex flex-col justify-between h-full overflow-hidden group">
+                <div className="glass-panel p-6 sm:p-8 rounded-2xl sm:rounded-[2rem] bg-white/5 border border-white/5 hover:border-white/10 transition-all duration-300 hover:bg-white/8 relative flex flex-col justify-between h-full overflow-hidden group">
                   {/* Gradient background on hover */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${step.bgGlow} to-transparent opacity-0 group-hover:opacity-50 transition-opacity duration-500`} />
 

@@ -72,7 +72,7 @@ export default function DashboardCharts() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="glass-panel p-6 bg-white/5 border border-white/10 rounded-[2rem] flex flex-col min-h-[400px]"
+        className="glass-panel p-4 sm:p-6 bg-white/5 border border-white/10 rounded-2xl sm:rounded-[2rem] flex flex-col min-h-[280px] sm:min-h-[400px]"
       >
         <div className="mb-6">
           <div className="flex items-start justify-between">
@@ -88,7 +88,7 @@ export default function DashboardCharts() {
           </div>
         </div>
 
-        <div className="flex-1 w-full min-h-[300px]">
+        <div className="flex-1 w-full min-h-[220px] sm:min-h-[300px]">
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={displayWeekly} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
               <defs>
@@ -117,14 +117,14 @@ export default function DashboardCharts() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
-        className="glass-panel p-6 bg-white/5 border border-white/10 rounded-[2rem] flex flex-col min-h-[300px]"
+        className="glass-panel p-4 sm:p-6 bg-white/5 border border-white/10 rounded-2xl sm:rounded-[2rem] flex flex-col min-h-[220px] sm:min-h-[300px]"
       >
         <div className="mb-6">
           <h3 className="text-lg font-bold text-white">{t('dashboard.charts.categoryTitle')}</h3>
           <p className="text-sm text-zinc-400">{t('dashboard.charts.categoryDesc')}</p>
         </div>
 
-        <div className="flex-1 w-full min-h-[200px]">
+        <div className="flex-1 w-full min-h-[160px] sm:min-h-[200px]">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={displayCategory} layout="vertical" margin={{ top: 0, right: 0, left: 0, bottom: 0 }}>
               <XAxis type="number" hide />

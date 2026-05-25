@@ -58,7 +58,7 @@ function ImpactTrendChart({ scans }: { scans: ScanRecord[] }) {
     <motion.div
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
-      className="glass-panel p-6 border border-white/10 rounded-[2rem] mb-6"
+      className="glass-panel p-4 sm:p-6 border border-white/10 rounded-2xl sm:rounded-[2rem] mb-4 sm:mb-6"
     >
       <div className="flex items-center justify-between mb-4">
         <div>
@@ -156,11 +156,11 @@ function ScanCard({
       {/* Collapsed row */}
       <button
         onClick={() => setExpanded(p => !p)}
-        className="w-full p-5 flex items-center gap-4 text-left"
+        className="w-full p-3 sm:p-5 flex items-center gap-3 sm:gap-4 text-left"
         aria-expanded={expanded}
       >
         {/* Category icon */}
-        <div className={`shrink-0 w-12 h-12 rounded-xl flex items-center justify-center border ${cfg.bg} ${cfg.border}`}>
+        <div className={`shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl flex items-center justify-center border ${cfg.bg} ${cfg.border}`}>
           <Icon className={`w-5 h-5 ${cfg.text}`} />
         </div>
 
@@ -179,7 +179,7 @@ function ScanCard({
         </div>
 
         {/* Right side metrics */}
-        <div className="shrink-0 flex items-center gap-4">
+        <div className="shrink-0 flex items-center gap-2 sm:gap-4">
           {/* Recyclability mini bar */}
           <div className="hidden sm:flex flex-col items-end gap-1">
             <span className="text-xs font-bold text-white">{scan.recyclability}%</span>
@@ -219,7 +219,7 @@ function ScanCard({
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           >
-            <div className="px-5 pb-5 border-t border-white/8 pt-4 grid sm:grid-cols-2 gap-4">
+            <div className="px-3 sm:px-5 pb-3 sm:pb-5 border-t border-white/8 pt-3 sm:pt-4 grid sm:grid-cols-2 gap-3 sm:gap-4">
               {/* Stats row */}
               <div className="grid grid-cols-2 gap-3">
                 <div className="p-3 rounded-xl bg-white/5 border border-white/8">

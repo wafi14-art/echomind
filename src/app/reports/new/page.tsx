@@ -26,22 +26,22 @@ export default function NewReportPage() {
     <ProtectedRoute>
       <div className="min-h-screen bg-black text-white flex flex-col">
         <Navbar />
-        <main className="flex-1 max-w-5xl w-full mx-auto px-6 py-24 mt-8">
+        <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-20 sm:py-24 mt-6 sm:mt-8">
           <PageTransition>
-            <div className="mb-10">
+            <div className="mb-7 sm:mb-10">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-bold uppercase tracking-widest mb-4">
                 <FileBarChart2 className="w-4 h-4" />
                 Report Generator
               </div>
-              <h1 className="text-4xl font-bold tracking-tight mb-3">Generate your first sustainability report</h1>
+              <h1 className="text-2xl sm:text-4xl font-bold tracking-tight mb-3">Generate your first sustainability report</h1>
               <p className="text-zinc-400 max-w-2xl">
                 Compile KPI summaries, AI highlights, strategic recommendations, and recent scan evidence into an exportable report.
               </p>
             </div>
 
-            <div className="grid lg:grid-cols-3 gap-6">
-              <section className="lg:col-span-2 glass-panel rounded-2xl border border-white/10 bg-white/5 p-6">
-                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+            <div className="grid lg:grid-cols-3 gap-4 sm:gap-6">
+              <section className="lg:col-span-2 glass-panel rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-6">
+                <div className="grid grid-cols-2 gap-3 mb-5 sm:mb-6">
                   {[
                     ['Total Scans', metrics.totalScans || scans.length],
                     ['CO2 Reduction', `${metrics.co2ReductionKg.toFixed(1)} kg`],
@@ -67,14 +67,14 @@ export default function NewReportPage() {
 
                 <button
                   onClick={handleGenerate}
-                  className="inline-flex items-center gap-2 rounded-xl bg-accent text-black px-5 py-3 font-bold hover:bg-accent-dark transition-all box-glow"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-accent text-black px-5 py-3 font-bold hover:bg-accent-dark transition-all box-glow"
                 >
                   <Download className="w-4 h-4" />
                   Generate and Export Report
                 </button>
               </section>
 
-              <aside className="glass-panel rounded-2xl border border-white/10 bg-white/5 p-6">
+              <aside className="glass-panel rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-6">
                 <FileBarChart2 className="w-8 h-8 text-accent mb-4" />
                 <h2 className="font-bold text-white mb-2">Report status</h2>
                 <p className="text-sm text-zinc-400 mb-4">

@@ -29,7 +29,7 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="py-24 px-6 relative overflow-hidden bg-[#050505]/40">
+    <section className="py-12 md:py-24 px-4 sm:px-6 relative overflow-hidden bg-[#050505]/40">
       {/* Background ambient highlights */}
       <div className="absolute top-[40%] right-[-10%] w-[500px] h-[300px] bg-accent/4 blur-[130px] rounded-full pointer-events-none" />
       <div className="absolute bottom-[10%] left-[-10%] w-[500px] h-[300px] bg-[#38bdf8]/3 blur-[130px] rounded-full pointer-events-none" />
@@ -57,7 +57,7 @@ export default function Testimonials() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: i * 0.15 }}
               whileHover={{ y: -6 }}
-              className={`glass-panel p-8 rounded-[2rem] bg-white/3 border transition-all duration-300 relative flex flex-col justify-between group overflow-hidden ${r.color}`}
+              className={`glass-panel p-6 sm:p-8 rounded-2xl sm:rounded-[2rem] bg-white/3 border transition-all duration-300 relative flex flex-col justify-between group overflow-hidden ${r.color}`}
             >
               {/* Subtle accent hover overlay */}
               <div className="absolute inset-0 bg-gradient-to-b from-white/[0.01] to-transparent pointer-events-none" />

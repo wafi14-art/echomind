@@ -173,7 +173,7 @@ export default function DashboardAIInsights() {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.4 }}
-      className="glass-panel p-6 bg-white/5 border border-white/10 rounded-[2rem] h-full flex flex-col"
+      className="glass-panel p-4 sm:p-6 bg-white/5 border border-white/10 rounded-2xl sm:rounded-[2rem] h-full flex flex-col"
     >
       {/* Header */}
       <div className="flex items-center justify-between mb-6 shrink-0">
@@ -226,7 +226,7 @@ export default function DashboardAIInsights() {
                 animate={{ opacity: 1, x: 0, height: 'auto' }}
                 exit={{ opacity: 0, x: 20, height: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.06 }}
-                className={`relative rounded-2xl border p-4 group cursor-default overflow-hidden ${cfg.bg} ${cfg.border} hover:brightness-110 transition-all`}
+                className={`relative rounded-xl sm:rounded-2xl border p-3.5 sm:p-4 group cursor-default overflow-hidden ${cfg.bg} ${cfg.border} hover:brightness-110 transition-all`}
               >
                 <div className={`absolute top-0 right-0 w-20 h-20 blur-[40px] opacity-20 rounded-full ${cfg.text.replace('text-', 'bg-')} pointer-events-none`} />
 
